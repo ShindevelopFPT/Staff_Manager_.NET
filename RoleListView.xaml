@@ -1,0 +1,29 @@
+﻿<UserControl x:Class="StaffManager.RoleListView"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    Height="300" Width="500">
+    <Grid Margin="10">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+        <TextBlock Text="Role List" FontWeight="Bold" FontSize="18" Margin="0,0,0,10" Grid.Row="0"/>
+        <StackPanel Orientation="Horizontal" Margin="0,0,0,10" Grid.Row="1" VerticalAlignment="Center">
+            <TextBox x:Name="RoleSearchBox" Width="200" Height="26" Margin="0,0,10,0" VerticalAlignment="Center" TextChanged="RoleSearchBox_TextChanged"/>
+            <Button Content="Reset" Width="80" Height="26" Click="RoleResetButton_Click"/>
+        </StackPanel>
+        <StackPanel Orientation="Horizontal" Margin="0,0,0,10" Grid.Row="2" VerticalAlignment="Center">
+            <Button Content="Add" Width="80" Margin="0,0,10,0" Click="AddButton_Click"/>
+            <Button Content="Edit" Width="80" Margin="0,0,10,0" Click="EditButton_Click"/>
+            <Button Content="Delete" Width="80" Click="DeleteButton_Click"/>
+        </StackPanel>
+        <DataGrid Grid.Row="3" x:Name="RoleDataGrid" AutoGenerateColumns="False" IsReadOnly="True" SelectionMode="Single">
+            <DataGrid.Columns>
+                <DataGridTextColumn Header="ID" Binding="{Binding RoleId}" Width="80"/>
+                <DataGridTextColumn Header="Name" Binding="{Binding RoleName}" Width="*"/>
+            </DataGrid.Columns>
+        </DataGrid>
+    </Grid>
+</UserControl>

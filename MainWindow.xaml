@@ -1,0 +1,18 @@
+﻿<Window x:Class="StaffManager.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Staff Manager" Height="600" Width="1200">
+    <DockPanel>
+        <StackPanel DockPanel.Dock="Left" Width="180" Background="#EEE">
+            <TextBlock Text="Menu" FontWeight="Bold" FontSize="18" Margin="10"/>
+            <Button x:Name="StaffButton" Content="Staff" Margin="10" Height="40" Click="StaffButton_Click"/>
+            <Button x:Name="DepartmentButton" Content="Department" Margin="10" Height="40" Click="DepartmentButton_Click"/>
+            <Button x:Name="RoleButton" Content="Role" Margin="10" Height="40" Click="RoleButton_Click"/>
+            <Button x:Name="PayrollButton" Content="Payroll" Margin="10" Height="40" Click="PayrollButton_Click"/>
+            <Button x:Name="UserButton" Content="User" Margin="10" Height="40" Click="UserButton_Click"/>
+            <Button x:Name="ReportAttendanceButton" Content="Report Attendance" Margin="10" Height="40" Click="ReportAttendanceButton_Click"/>
+            <Button x:Name="LogoutButton" Content="Logout" Margin="10" Height="40" Click="LogoutButton_Click" VerticalAlignment="Bottom"/>
+        </StackPanel>
+        <ContentControl x:Name="MainContent" />
+    </DockPanel>
+</Window>
